@@ -46,3 +46,9 @@ The Power BI report contains five pages:
 ## Project Status
 
 Completed — Data analysis, dashboard development, and project documentation.
+
+## Dashboard Preview
+
+![DataCo Supply Chain Dashboard](dashboard-preview.png)
+
+[View Complete Power BI Dashboard](DataCo_Supply_Chain_Dashboard.pdf)
