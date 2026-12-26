@@ -1,2 +1,48 @@
-# dataco-supply-chain-analytics
-Supply chain analytics project exploring delivery performance, delays, business impact and operational insights using Excel and Power BI. 
+# DataCo Supply Chain Analytics
+
+An Excel and Power BI case study analysing supply chain delivery performance, delays, business impact, and operational patterns.
+
+## Project Overview
+
+This project explores delivery performance across 180,519 order-item records from the DataCo Supply Chain dataset. The objective is to identify delivery challenges, understand their business impact, and highlight areas where operational improvements may be needed.
+
+## Business Objectives
+
+- Evaluate overall delivery performance.
+- Compare delivery outcomes across shipping modes.
+- Analyse product categories with high late-delivery volumes.
+- Examine delivery patterns across customer segments, markets, and regions.
+- Develop data-driven operational recommendations.
+
+## Tools & Technologies
+
+- Microsoft Excel – Data cleaning and analysis
+- Microsoft Power BI – Data modelling, DAX measures, and interactive dashboards
+
+## Key Findings
+
+- The overall late-delivery rate was **57.29%**, excluding canceled items.
+- First Class shipments had a **100% late-delivery rate** among non-canceled items.
+- Cleats, Men's Footwear, and Women's Apparel were among the major contributors to late-delivery volume.
+- LATAM and Europe together accounted for **56.36% of all late items**.
+- Customer segments showed relatively similar late-delivery rates.
+
+## Dashboard
+
+The Power BI report contains five pages:
+
+1. Executive Overview
+2. Delivery Performance Analysis
+3. Delivery Delays & Business Impact
+4. Customer & Order Patterns
+5. Business Recommendations
+
+## Limitations
+
+- The analysis identifies patterns and associations, not confirmed root causes.
+- Sales and profit figures associated with late items should not be interpreted as financial losses caused by delays.
+- The analysis is based on historical dataset records rather than real-time supply chain activity.
+
+## Project Status
+
+Completed — Data analysis, dashboard development, and project documentation.
