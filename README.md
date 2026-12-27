@@ -22,7 +22,7 @@ This project explores delivery performance across 180,519 order-item records fro
 ## Key Findings
 
 - The overall late-delivery rate was **57.29%**, excluding canceled items.
-- First Class shipments had a **100% late-delivery rate** among non-canceled items.
+- First Class shipments had a 100% late-delivery rate among non-canceled items: they took 2 days against a scheduled 1 day.
 - Cleats, Men's Footwear, and Women's Apparel were among the major contributors to late-delivery volume.
 - LATAM and Europe together accounted for **56.36% of all late items**.
 - Customer segments showed relatively similar late-delivery rates.
