@@ -19,10 +19,20 @@ This project explores delivery performance across 180,519 order-item records fro
 - Microsoft Excel – Data cleaning and analysis
 - Microsoft Power BI – Data modelling, DAX measures, and interactive dashboards
 
+## Data Preparation and Analysis (Excel)
+
+- Reviewed the dataset structure, column names and data types.
+- Found 8 missing values in Customer Lname and 3 in Customer Zipcode. These records were kept because the fields were not essential to the delivery analysis.
+- Checked Order Item Id for duplicates and found none.
+- Grouped delivery statuses into Early, Late, On Time and Canceled, and cross-checked the grouping with a Pivot Table.
+- Used Pivot Tables to compare delivery outcomes by shipping mode, product category, customer segment, region and market.
+- Compared actual shipping days, sales, profit and profit ratio across groups.
+- Calculated late-delivery rates, excluding canceled items.
+
 ## Key Findings
 
 - The overall late-delivery rate was **57.29%**, excluding canceled items.
-- First Class shipments had a 100% late-delivery rate among non-canceled items: they took 2 days against a scheduled 1 day.
+- First Class shipments had a **100% late-delivery rate** among non-canceled items: they took 2 days against a scheduled 1 day.
 - Cleats, Men's Footwear, and Women's Apparel were among the major contributors to late-delivery volume.
 - LATAM and Europe together accounted for **56.36% of all late items**.
 - Customer segments showed relatively similar late-delivery rates.
