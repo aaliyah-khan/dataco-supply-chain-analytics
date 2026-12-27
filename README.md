@@ -42,6 +42,7 @@ The Power BI report contains five pages:
 - The analysis identifies patterns and associations, not confirmed root causes.
 - Sales and profit figures associated with late items should not be interpreted as financial losses caused by delays.
 - The analysis is based on historical dataset records rather than real-time supply chain activity.
+- Monthly sales drop sharply in the last few months of the data. The cause has not been checked, so this should not be read as a confirmed business decline.
 
 ## Project Status
 
@@ -52,3 +53,5 @@ Completed — Data analysis, dashboard development, and project documentation.
 ![DataCo Supply Chain Dashboard](dashboard-preview.png)
 
 [View Complete Power BI Dashboard](DataCo_Supply_Chain_Dashboard.pdf)
+
+[View Case Study](DataCo_Supply_Chain_Analytics_Case_Study.pdf)
