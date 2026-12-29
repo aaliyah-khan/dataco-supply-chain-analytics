@@ -32,10 +32,25 @@ This project explores delivery performance across 180,519 order-item records fro
 ## Key Findings
 
 - The overall late-delivery rate was **57.29%**, excluding canceled items.
-- First Class shipments had a **100% late-delivery rate** among non-canceled items: they took 2 days against a scheduled 1 day.
+- Shipping mode showed the clearest difference in late-delivery rate:
+
+| Shipping Mode | Late-Delivery Rate |
+|---|---:|
+| First Class | 100.00% |
+| Second Class | 79.83% |
+| Same Day | 47.93% |
+| Standard Class | 39.77% |
+
+- First Class items took 2 days against a scheduled 1 day. Second Class items took about 3.99 days against a scheduled 2 days.
 - Cleats, Men's Footwear, and Women's Apparel were among the major contributors to late-delivery volume.
-- LATAM and Europe together accounted for **56.36% of all late items**.
+- Late-delivery rates were similar across markets (**56.84% to 57.69%**). LATAM and Europe together had **56.36% of all late items**, but this reflects volume: LATAM's rate (56.87%) is below the overall rate.
 - Customer segments showed relatively similar late-delivery rates.
+
+## Recommendations
+
+1. Review the delivery commitments for First Class and Second Class first.
+2. Investigate dispatch and transit time for these two modes before changing the promised days.
+3. Treat delay as a problem across all markets, not only LATAM and Europe.
 
 ## Dashboard
 
@@ -49,6 +64,7 @@ The Power BI report contains five pages:
 
 ## Limitations
 
+- The overall late rate (57.29%) excludes canceled items. Charts labelled "All Items" include them, so Late appears as 54.83% there.
 - The analysis identifies patterns and associations, not confirmed root causes.
 - Sales and profit figures associated with late items should not be interpreted as financial losses caused by delays.
 - The analysis is based on historical dataset records rather than real-time supply chain activity.
