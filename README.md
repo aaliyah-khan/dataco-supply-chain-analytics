@@ -42,7 +42,7 @@ This project explores delivery performance across 180,519 order-item records fro
 | Standard Class | 39.77% |
 
 - First Class items took 2 days against a scheduled 1 day. Second Class items took about 3.99 days against a scheduled 2 days.
-- Cleats, Men's Footwear, and Women's Apparel were among the major contributors to late-delivery volume.
+- Cleats, Men's Footwear, and Women's Apparel had the most late items, but their late rates (**57.01% to 57.40%**) were close to the overall 57.29%. Their high counts reflect volume.
 - Late-delivery rates were similar across markets (**56.84% to 57.69%**). LATAM and Europe together had **56.36% of all late items**, but this reflects volume: LATAM's rate (56.87%) is below the overall rate.
 - Customer segments showed relatively similar late-delivery rates.
 
@@ -68,7 +68,7 @@ The Power BI report contains five pages:
 - The analysis identifies patterns and associations, not confirmed root causes.
 - Sales and profit figures associated with late items should not be interpreted as financial losses caused by delays.
 - The analysis is based on historical dataset records rather than real-time supply chain activity.
-- Monthly sales drop sharply in the last few months of the data. The cause has not been checked, so this should not be read as a confirmed business decline.
+- From 3 October 2017 the data changes pattern: every order has exactly one item (about 3 before) and the product categories are almost entirely different. The sales fall at the end should not be read as a confirmed business decline. The reason for the change is unknown.
 
 ## Project Status
 
